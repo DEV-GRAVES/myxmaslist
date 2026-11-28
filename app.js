@@ -73,7 +73,8 @@ function render() {
     }
     const actions = element('div', 'card-actions');
     const link = element('a', 'product-link', 'View original item ↗');
-    link.href = item.url;
+    const target = new URL(item.url);
+    if (target.protocol === 'https:' || target.protocol === 'http:') link.href = target.href;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     actions.append(link);
