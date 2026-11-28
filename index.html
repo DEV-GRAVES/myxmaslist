@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#193d32">
+  <meta name="description" content="Chris' Christmas wish list for Mom.">
+  <title>Chris' Xmas List for Mom</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">A LITTLE LIST, MADE WITH LOVE</p>
+        <h1>Chris' Xmas List <span>for Mom</span></h1>
+        <p class="intro">A few things on my wish list, all in one place. No pressure, just ideas. <span aria-hidden="true">♥</span></p>
+      </div>
+      <div class="hero-mark" aria-hidden="true">✳</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="shared-banner" class="notice" hidden>
+      <div><strong>You're viewing a shared list.</strong> This is a snapshot, not a live list.</div>
+      <button id="save-copy" type="button" class="button secondary">Save a copy to this browser</button>
+    </section>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section class="list-heading">
+      <div>
+        <p class="eyebrow dark">THE WISH LIST</p>
+        <h2>All the good stuff <span id="item-count" class="count">0</span></h2>
+        <p>Ideas to make shopping a little easier.</p>
+      </div>
+      <button id="share" type="button" class="button secondary">↗ &nbsp; Share this list</button>
+    </section>
+
+    <div id="share-panel" class="share-panel" hidden>
+      <label for="share-url">Share this snapshot link</label>
+      <p>Anyone with this link can see the list. Changes won't appear until you share a new link.</p>
+      <div class="share-row">
+        <input id="share-url" type="text" readonly>
+        <button id="copy-share" type="button" class="button secondary">Copy link</button>
+      </div>
+    </div>
+
+    <div id="items" class="items"></div>
+    <div id="empty" class="empty">
+      <div class="empty-icon" aria-hidden="true">✧</div>
+      <h3>A little room for wishes</h3>
+      <p>The list is empty for now. Add a link below to get started.</p>
+    </div>
+
+    <section id="editor" class="editor">
+      <div class="editor-heading">
+        <div>
+          <p class="eyebrow dark">MAKE A WISH</p>
+          <h2 id="form-title">Add an item</h2>
+          <p>Start with a product link, then fill in the details.</p>
+        </div>
+        <span aria-hidden="true">✳</span>
+      </div>
+      <form id="item-form">
+        <div class="field link-field">
+          <label for="url">Original product link <span>required</span></label>
+          <div class="link-row">
+            <input id="url" type="url" placeholder="https://example.com/product" required>
+            <button type="button" id="fill-link" class="button secondary">Use link</button>
+          </div>
+          <small>We'll suggest a name and store from the link. Check and edit the details before saving.</small>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="name">Item name <span>required</span></label><input id="name" required maxlength="200" placeholder="What are you wishing for?"></div>
+          <div class="field"><label for="store">Website or store</label><input id="store" maxlength="200" placeholder="Where to find it"></div>
+          <div class="field"><label for="cost">Assumed cost</label><input id="cost" maxlength="100" placeholder="e.g. About $50"></div>
+          <div class="field full"><label for="description">Description</label><textarea id="description" maxlength="2000" rows="2" placeholder="Size, color, or anything else to know"></textarea></div>
+          <div class="field full"><label for="notes">Shopping notes &amp; guidance</label><textarea id="notes" maxlength="4000" rows="4" placeholder="Cheaper options, delivery timing, promo codes, or other tips"></textarea><small>Prices, availability, delivery times, and promo codes can change. Verify them with the retailer.</small></div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="button primary" id="submit-item">+ &nbsp; Add to the list</button>
+          <button type="button" id="cancel-edit" class="button text-button" hidden>Cancel edit</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap">Made with love, for Mom <span aria-hidden="true">♥</span></footer>
+</body>
+</html>
