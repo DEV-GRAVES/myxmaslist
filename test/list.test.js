@@ -1,30 +1,5 @@
-import { test } from 'node:test';
-import assert from 'node:assert/strict';
-import { validUrl, suggestions, normalizeItems, encodeList, decodeList } from '../list.js';
-
-test('suggests editable details without claiming live price or stock', () => {
-  const result = suggestions('https://www.example.com/products/winter-coat?color=red');
-  assert.equal(result.name, 'winter coat');
-  assert.equal(result.store, 'example.com');
-  assert.match(result.notes, /check stock, delivery dates/);
-});
-
-test('accepts only safe web links without embedded credentials', () => {
-  assert.equal(validUrl('https://example.com/item'), true);
-  const credentialsUrl = 'https://' + 'user' + ':' + 'pass' + '@example.com';
-  for (const url of ['javascript:alert(1)', 'file:///tmp/item', credentialsUrl, 'not a link']) {
-    assert.equal(validUrl(url), false);
-  }
-});
-
-test('share snapshots round-trip all item fields and unicode', () => {
-  const items = [{ url: 'https://example.com/item?a=1&b=2', name: 'Café mug', description: 'Red', cost: 'About $20', store: 'Example', notes: 'Check shipping & discounts.' }];
-  assert.deepEqual(decodeList(encodeList(items)), items);
-});
-
-test('rejects malformed, unsafe, and oversized shared lists', () => {
-  assert.throws(() => decodeList('%not-json'));
-  assert.throws(() => decodeList(encodeURIComponent(JSON.stringify([{ url: 'javascript:alert(1)', name: 'Bad' }]))));
-  assert.throws(() => normalizeItems(Array(201).fill({ url: 'https://example.com', name: 'Item' })));
-  assert.throws(() => decodeList('a'.repeat(100001)));
-});
+import {test} from 'node:test';import assert from 'node:assert/strict';import {safeUrl,normalizeItems,selectItems,totalCost} from '../list.js';import {readFileSync} from 'node:fs';
+const a={name:'Mug',url:'https://example.com/a',cost:15,category:'Home',addedAt:'2026-11-28'},b={name:'Coat',url:'https://example.com/b',cost:null,category:'Clothes',addedAt:'2026-11-29'};
+test('valid data file',()=>assert.ok(Array.isArray(normalizeItems(JSON.parse(readFileSync(new URL('../data/gifts.json',import.meta.url),'utf8'))))));
+test('reject unsafe urls and invalid prices',()=>{assert.equal(safeUrl('javascript:alert(1)'),null);assert.equal(safeUrl('https://user:pass@example.com'),null);assert.throws(()=>normalizeItems([{...a,cost:-1}]))});
+test('filter, sort, total',()=>{assert.deepEqual(selectItems([a,b],'mug'),[a]);assert.deepEqual(selectItems([a,b],'','Clothes'),[b]);assert.deepEqual(selectItems([a,b],'','','low'),[a,b]);assert.equal(totalCost([a,b]),15)});

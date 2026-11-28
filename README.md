@@ -1,17 +1,14 @@
 # Chris' Xmas List for Mom
+A public, read-only Christmas gift guide. GitHub Pages serves the website. The authoritative list is `data/gifts.json`; each visitor loads it on page load. No local storage, snapshot URLs, Google Sheets, or credentials in the frontend.
 
-A small, static Christmas wish list. Add a retail product link, select **Use link** to suggest a name, store and shopping checklist, then review and fill in the remaining details before saving. Items can be edited or removed. Prices are estimates; stock, shipping and promotions are not checked automatically.
+## Add a gift
+ChatGPT should research consumer retail links through Christmas Day 2026 unless explicitly excluded. Microsoft and work links are not gifts. Read the current JSON, preserve existing entries, check duplicates by URL and exact variant, append or update the verified item, and commit to master. Never invent prices, inventory, promo codes, or delivery dates. Use null for unknown cost and empty strings for unavailable notes. Public repository: never store personal information, tokens, or private URLs.
 
-## Run and share
-
-Serve this directory with any static web server, for example:
-
-```sh
-python3 -m http.server 8000
+Example schema (not a real gift):
+```json
+{"id":"unique-id","name":"Product name","description":"Exact size/color/model","cost":null,"store":"Retailer","url":"https://example.com/product","image":"","category":"Other","availability":"","delivery":"","promoCodes":"","notes":"","alternatives":[],"addedAt":"2026-11-28","lastChecked":"2026-11-28"}
 ```
+Alternatives: objects with store, url, cost (number or null), notes. Prices in USD. Estimated total excludes unknown prices.
 
-Open `http://localhost:8000`. To share with someone else, first publish these files on a static host (such as GitHub Pages), then use **Share this list** and send the generated link. A localhost or file link won't work on another person's device.
-
-Your editable list is saved in that browser's local storage, not in an online account. Clearing browser data or switching browsers/devices will not carry it over. A share link contains a **snapshot** of the whole list; anyone with the link can read it. Don't include private information. Changes require a new share link, and long lists may exceed practical URL limits. A recipient can save a shared list as their own editable copy, replacing any list stored in their browser.
-
-Run the focused checks with `npm test` (Node.js required; no dependencies to install).
+## Deployment
+In Settings > Pages, choose Deploy from a branch, master, / (root), and Save. Expected URL: https://dev-graves.github.io/myxmaslist/. Updates deploy automatically after commits. Run npm test; locally serve with python3 -m http.server 8000.
