@@ -28,5 +28,35 @@
     ],
     "addedAt": "2026-11-28",
     "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "nike-pegasus-plus-2-im2541-100",
+    "name": "Nike Pegasus Plus 2 Men's Road Running Shoes",
+    "description": "Men's US size 11. White / Grey Fog / Pure Platinum / Reflective Silver. Style IM2541-100.",
+    "cost": 170,
+    "store": "Nike",
+    "url": "https://www.nike.com/t/pegasus-plus-2-mens-road-running-shoes-p9ePl101/IM2541-100",
+    "image": "",
+    "category": "Footwear",
+    "availability": "Size 11 stock not verified.",
+    "delivery": "Compare delivery dates and local pickup at checkout.",
+    "promoCodes": "No verified applicable promo code.",
+    "notes": "Estimated retail price $170. Compare exact style and size at Finish Line and JD Sports; current discounts and stock not verified.",
+    "alternatives": [
+      {
+        "store": "Finish Line",
+        "url": "https://www.finishline.com/pdp/mens-nike-pegasus-plus-2-running-shoes/prod30181732/IM2541/100",
+        "cost": null,
+        "notes": "Exact color listing; check size 11."
+      },
+      {
+        "store": "JD Sports",
+        "url": "https://www.jdsports.com/pdp/mens-nike-pegasus-plus-2-running-shoes/prod30181732/IM2541/100",
+        "cost": null,
+        "notes": "Exact color listing; check size 11."
+      }
+    ],
+    "addedAt": "2026-11-28",
+    "lastChecked": "2026-11-28"
   }
 ]
