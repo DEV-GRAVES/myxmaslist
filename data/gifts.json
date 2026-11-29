@@ -58,5 +58,29 @@
     ],
     "addedAt": "2026-11-28",
     "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "samsung-fit-plus-muf-512ab-am",
+    "name": "Samsung FIT Plus 512GB USB Flash Drive",
+    "description": "Black, model MUF-512AB/AM; compact plug-and-stay USB-A 3.2 Gen 1 drive, 512GB, up to 400 MB/s read speed, five-year limited warranty.",
+    "cost": 73.99,
+    "store": "CDW",
+    "url": "https://www.cdw.com/product/samsung-fit-plus-muf-512ab-usb-flash-drive-512-gb/8124221?cm_ven=acquirgy&cm_cat=google&cm_pla=NA-NA-Samsung_DR&cm_ite=8124221",
+    "image": "https://webobjects2.cdw.com/is/image/CDW/8124221?%24product-detail%24=",
+    "category": "Electronics",
+    "availability": "CDW displays Add to Cart; physical stock not confirmed. Staples lists the exact model as out of stock.",
+    "delivery": "Check CDW checkout for shipping date and charges before ordering.",
+    "promoCodes": "No verified promo code. CDW offers sign-in pricing which may differ.",
+    "notes": "CDW's $73.99 listed price is substantially lower than the exact model at Staples ($143.99, out of stock). Choose the 512GB FIT Plus USB-A, not the USB-C or BAR Plus model. Do not substitute without confirmation. Product image URL sourced from CDW but rendering not verified.",
+    "alternatives": [
+      {
+        "store": "Staples",
+        "url": "https://www.staples.com/samsung-fit-plus-512gb-3-2-gen-1-type-a-flash-drive-black-muf-512ab-am/product_IM1JT9065",
+        "cost": 143.99,
+        "notes": "Exact model, out of stock for delivery when checked."
+      }
+    ],
+    "addedAt": "2026-11-28",
+    "lastChecked": "2026-11-28"
   }
 ]
