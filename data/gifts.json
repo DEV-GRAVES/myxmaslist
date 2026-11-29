@@ -82,5 +82,35 @@
     ],
     "addedAt": "2026-11-28",
     "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "tnf-etip-nf0a4sha-jk3-m",
+    "name": "The North Face Etip Recycled Gloves",
+    "description": "Size M (Medium), TNF Black (JK3), style NF0A4SHA. Touchscreen-compatible four-way stretch fleece, silicone palm grip, 93% recycled polyester and 7% elastane.",
+    "cost": 50,
+    "store": "The North Face",
+    "url": "https://www.thenorthface.com/en-us/p/shop-all/accessories/gloves-730284/etip-recycled-glove-NF0A4SHA?color=JK3&showCategory=true&utm_content=ecomm&utm_medium=cpc&utm_source=google&utm_campaign=US+|+all+|+Hybrid+|+SHOP+-+AUT+~+All+NB+Trending+%26+Priority+Products+Cluster-+General+-+PMax+Shopping+|+UC17&utm_term=&gclsrc=aw.ds&gad_source=1&gad_campaignid=23032378946&gbraid=0AAAAADl87iYDI3H1byGT1c4H1S5NMNeEX&gclid=EAIaIQobChMIns3J6cqtmAMV9CvUAR3pSCqaEAQYDiABEgL87PD_BwE&size=M",
+    "image": "",
+    "category": "Accessories",
+    "availability": "Medium in TNF Black requested; size-specific inventory not confirmed.",
+    "delivery": "Check shipping and local pickup after selecting black and medium.",
+    "promoCodes": "No verified promo code.",
+    "notes": "Manufacturer's indexed black-color listing shows $50; another general product listing shows $35, but that price is not confirmed for black medium. Check checkout before ordering. Lightweight fleece gloves for everyday use, not heavy insulated winter gloves. Original URL retained; image not verified.",
+    "alternatives": [
+      {
+        "store": "REI",
+        "url": "https://www.rei.com/product/177662/the-north-face-etip-recycled-gloves-mens",
+        "cost": null,
+        "notes": "Compare exact black medium variant, price and local pickup."
+      },
+      {
+        "store": "The North Face (alternate listing)",
+        "url": "https://www.thenorthface.com/en-us/p/accessories/gloves-730284/etip-recycled-gloves-NF0A4SHA?color=JK3",
+        "cost": 50,
+        "notes": "Indexed black listing; select medium and verify price."
+      }
+    ],
+    "addedAt": "2026-11-29",
+    "lastChecked": "2026-11-29"
   }
 ]
