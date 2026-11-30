@@ -227,5 +227,35 @@
     ],
     "addedAt": "2026-11-30",
     "lastChecked": "2026-11-30"
+  },
+  {
+    "id": "nike-air-max-dn8-fq7860-002-11",
+    "name": "Nike Air Max Dn8 Men's Shoes",
+    "description": "Men's US size 11, Black/Black/Anthracite/Anthracite, FQ7860-002. Eight Dynamic Air tubes and breathable mesh upper.",
+    "cost": 180,
+    "store": "Nike",
+    "url": "https://nike.sng.link/Astn5/6tbz/r_b84a3e6048",
+    "image": "https://www.shoepalace.com/cdn/shop/files/63e1fa385e216cf1bba34178c5d995d3_2048x2048.jpg?title=nike-fq7860-002-air-max-dn8-mens-running-shoes-black-anthracite&v=1741128842",
+    "category": "Footwear",
+    "availability": "Nike size 11 stock not verified.",
+    "delivery": "Check delivery at checkout; Shoe Palace advertises free continental US shipping.",
+    "promoCodes": "No verified shoe discount code.",
+    "notes": "Budget estimate $180 based on a third-party listing at $178.18; Nike direct price unavailable. Confirm exact style, size and seller before ordering.",
+    "alternatives": [
+      {
+        "store": "Walmart / Stadium Goods",
+        "url": "https://business.walmart.com/ip/NIKE-MENS-Air-Max-Dn8-Black-FQ7860-002-FQ7860-002-from-Stadium-Goods/19697570527",
+        "cost": 178.18,
+        "notes": "Size 11 listed; verify checkout availability and price."
+      },
+      {
+        "store": "Shoe Palace",
+        "url": "https://www.shoepalace.com/products/nike-fq7860-002-air-max-dn8-mens-running-shoes-black-anthracite",
+        "cost": 200,
+        "notes": "Exact style; verify stock and price."
+      }
+    ],
+    "addedAt": "2026-11-30",
+    "lastChecked": "2026-11-30"
   }
 ]
