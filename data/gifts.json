@@ -197,5 +197,35 @@
     "url": "https://www.walmart.com/ip/5337510752?sid=a23bbd95-ccc8-4a97-b420-f0ebde846fa0",
     "category": "Home",
     "notes": "Indexed Walmart rollback $148, was $179; confirm at checkout."
+  },
+  {
+    "id": "kenneth-cole-captain-combat-black-11",
+    "name": "Kenneth Cole Reaction Men's Captain Combat Boots",
+    "description": "Black, men's US size 11, standard width (11M). Dual zippers, adjustable laces, cap toe, removable cushioned insole and lug sole.",
+    "cost": 140,
+    "store": "Macy's",
+    "url": "https://www.macys.com/shop/product/kenneth-cole-reaction-mens-captain-combat-boots?ID=23447250&swatchColor=Black",
+    "image": "https://m.media-amazon.com/images/I/619ASx0mlyL._SX700_.jpg",
+    "category": "Footwear",
+    "availability": "Size 11M is listed; live inventory not verified.",
+    "delivery": "Confirm delivery date at checkout. Macy's requires vendor returns by mail.",
+    "promoCodes": "No verified active code.",
+    "notes": "Macy's indexed product price $140; prior promotions as low as $70. Check DSW Black Friday advertised $79.99 and Zappos $111.96. Prices and size-specific availability need checkout confirmation. Image sourced from Zappos.",
+    "alternatives": [
+      {
+        "store": "DSW",
+        "url": "https://www.dsw.com/product/reaction-kenneth-cole-captain-combat-boot/605498",
+        "cost": 79.99,
+        "notes": "Black Friday category advertisement; confirm offer and size 11."
+      },
+      {
+        "store": "Zappos",
+        "url": "https://www.zappos.com/p/mens-kenneth-cole-captain-combat-black/product/10037058/color/3",
+        "cost": 111.96,
+        "notes": "Indexed price; free delivery advertised. Confirm size and price."
+      }
+    ],
+    "addedAt": "2026-11-30",
+    "lastChecked": "2026-11-30"
   }
 ]
