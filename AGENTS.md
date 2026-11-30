@@ -12,3 +12,9 @@ Treat every consumer product URL shared by the owner, including shortened URLs, 
 7. Return item name, price estimate, commit link and verification status. If commit fails, retain the pending submission where possible and explicitly report the failure. Reconcile unresolved submissions on subsequent intake; never mark a pending entry as a confirmed product without evidence.
 
 Stop automatically treating links as gifts after December 25, 2026. The website is read-only for Mom; no purchase, order or payment is authorized.
+
+## Mandatory product image persistence
+- An image displayed in ChatGPT is not a saved website image. Capture the actual direct HTTPS image URL from the retailer's product metadata or image-search result, not the product page URL, chat reference, or search thumbnail proxy. Match model, color and variant; disclose any representative image.
+- Populate the `image` field before committing whenever a suitable source exists. Prefer stable manufacturer or retailer CDN URLs; where authorized and supported, store a repository-hosted image asset and use a relative URL only after confirming the website supports it. Do not invent URLs or substitute a different model. Preserve existing valid images on updates.
+- Verify the committed JSON contains the image reference, and where possible test HTTP image retrieval and the live site's actual rendering. A populated URL is not proof of rendering. If an image cannot be identified or retrieved, commit the gift anyway, mark the image pending in notes, and report the limitation. Recheck missing images during future intake without deleting other entries.
+- For each intake report separately: gift committed, image saved, and live image rendering verified or pending. Never claim image completion solely from a chat preview.
