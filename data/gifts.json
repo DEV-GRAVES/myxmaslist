@@ -27,7 +27,8 @@
       }
     ],
     "addedAt": "2026-11-28",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-11-28",
+    "priority": false
   },
   {
     "id": "nike-pegasus-plus-2-im2541-100",
@@ -57,7 +58,8 @@
       }
     ],
     "addedAt": "2026-11-28",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-11-28",
+    "priority": true
   },
   {
     "id": "samsung-fit-plus-muf-512ab-am",
@@ -81,7 +83,8 @@
       }
     ],
     "addedAt": "2026-11-28",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-11-28",
+    "priority": false
   },
   {
     "id": "tnf-etip-nf0a4sha-jk3-m",
@@ -111,7 +114,8 @@
       }
     ],
     "addedAt": "2026-11-29",
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "priority": false
   },
   {
     "image": "https://www.buydig.com/shop/product-image.aspx?picId=1131934&size=500",
@@ -128,7 +132,8 @@
     "store": "Amazon",
     "url": "https://a.co/d/0hIJgK0D",
     "category": "Travel",
-    "notes": "Previously reported deal estimate $169.73; confirm current price and exact color."
+    "notes": "Previously reported deal estimate $169.73; confirm current price and exact color.",
+    "priority": false
   },
   {
     "image": "https://img.croketglobal.net/item/thumbnail/40d1ca89-e147-4cc6-b6f3-08dd6e56b00e.webp",
@@ -145,7 +150,8 @@
     "store": "Nike",
     "url": "https://www.nike.com/w?q=everyday%20plus%20cushioned%20no%20show",
     "category": "Clothing",
-    "notes": "Target $21 or less; prior deal estimate, not live verified."
+    "notes": "Target $21 or less; prior deal estimate, not live verified.",
+    "priority": true
   },
   {
     "image": "https://7dreamsport.ua/wa-data/public/shop/products/81/63/86381/images/486437/486437.2000x0.jpg",
@@ -162,7 +168,8 @@
     "store": "Nike",
     "url": "https://www.nike.com/w?q=everyday%20plus%20cushioned%20crew",
     "category": "Clothing",
-    "notes": "Target $17–21; prior deal estimate, not live verified."
+    "notes": "Target $17–21; prior deal estimate, not live verified.",
+    "priority": true
   },
   {
     "image": "",
@@ -179,7 +186,8 @@
     "store": "Express",
     "url": "https://www.express.com/mens-clothing/whats-hot/must-haves/cat4820004",
     "category": "Clothing",
-    "notes": "Target $30 or less; prior deal estimate. Confirm pack and size."
+    "notes": "Target $30 or less; prior deal estimate. Confirm pack and size.",
+    "priority": false
   },
   {
     "image": "https://i5.walmartimages.com/seo/Shark-Mess-Master-Corded-Heavy-Duty-Vacuum-Mop-Self-Cleaning-Floor-Machine_006cc63b-49a2-4092-a50c-129286de2203.3a80452e7b8525f29c2bd7753ece1e88.jpeg",
@@ -196,7 +204,8 @@
     "store": "Walmart",
     "url": "https://www.walmart.com/ip/5337510752?sid=a23bbd95-ccc8-4a97-b420-f0ebde846fa0",
     "category": "Home",
-    "notes": "Indexed Walmart rollback $148, was $179; confirm at checkout."
+    "notes": "Indexed Walmart rollback $148, was $179; confirm at checkout.",
+    "priority": false
   },
   {
     "id": "kenneth-cole-captain-combat-black-11",
@@ -226,7 +235,8 @@
       }
     ],
     "addedAt": "2026-11-30",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-11-30",
+    "priority": false
   },
   {
     "id": "nike-air-max-dn8-fq7860-002-11",
@@ -256,6 +266,7 @@
       }
     ],
     "addedAt": "2026-11-30",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-11-30",
+    "priority": false
   }
 ]
