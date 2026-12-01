@@ -239,21 +239,22 @@
     "priority": false
   },
   {
-    "id": "nike-replacement-7f0dee92a8",
-    "name": "Nike Shoes — New Selection",
-    "description": "Men's US size 11. Exact model and color to be confirmed from the original Nike app link.",
-    "cost": null,
+    "id": "nike-pegasus-premium-hq2592-023-11",
+    "name": "Nike Pegasus Premium Men's Road Running Shoes",
+    "description": "Men's US size 11. Smokey Blue / Dark Slate / Racer Blue / Black, HQ2592-023. Breathable engineered mesh and ZoomX, full-length Air Zoom and ReactX cushioning.",
+    "cost": 220,
     "store": "Nike",
-    "url": "https://nike.sng.link/Astn5/6tbz/r_7f0dee92a8",
-    "image": "",
+    "url": "https://www.nike.com/t/pegasus-premium-mens-road-running-shoes-kWXqW9yR/HQ2592-023",
+    "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto%2Cq_auto%3Aeco%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/991cd328-c085-4b26-81df-a3fc2e4ae6bb/NIKE%2BPEGASUS%2BPREMIUM.png",
     "category": "Footwear",
-    "availability": "Size 11 requested; stock unverified.",
-    "delivery": "Check Nike checkout.",
-    "promoCodes": "",
-    "notes": "Replaces black Air Max Dn8. Open the original Nike link to view the selected shoes. Product details and price could not be verified.",
+    "availability": "Men's size 11 is listed by Nike; live inventory not confirmed.",
+    "delivery": "Nike offers free standard shipping on orders $50+ for members and pickup at select stores. Confirm at checkout.",
+    "promoCodes": "Nike displays See Price in Bag; check for an additional discount at checkout. No specific code verified.",
+    "notes": "Nike lists $220. Order men's size 11 as requested. Some reviews indicate a narrow fit. Official Nike image URL saved; image rendering could not be independently verified.",
     "alternatives": [],
     "priority": false,
-    "addedAt": "2026-12-01"
+    "addedAt": "2026-12-01",
+    "lastChecked": "2026-12-01"
   },
   {
     "id": "express-gift-card",
