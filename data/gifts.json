@@ -268,5 +268,39 @@
     "addedAt": "2026-11-30",
     "lastChecked": "2026-11-30",
     "priority": false
+  },
+  {
+    "id": "express-gift-card",
+    "name": "Express Gift Card",
+    "store": "Express",
+    "url": "https://www.express.com/",
+    "description": "Gift card for clothing and accessories. Any denomination is welcome.",
+    "cost": null,
+    "image": "",
+    "category": "Gift Cards",
+    "availability": "Gift card idea; no amount specified.",
+    "delivery": "Choose physical or digital delivery if available.",
+    "promoCodes": "",
+    "notes": "No specific dollar amount requested.",
+    "alternatives": [],
+    "priority": false,
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "lowes-gift-card",
+    "name": "Lowe's Gift Card",
+    "store": "Lowe's",
+    "url": "https://www.lowes.com/l/shop/gift-cards",
+    "description": "Gift card for home improvement, tools and supplies. Any denomination is welcome.",
+    "cost": null,
+    "image": "",
+    "category": "Gift Cards",
+    "availability": "Gift card idea; no amount specified.",
+    "delivery": "Choose physical or digital delivery if available.",
+    "promoCodes": "",
+    "notes": "No specific dollar amount requested.",
+    "alternatives": [],
+    "priority": false,
+    "addedAt": "2026-12-01"
   }
 ]
