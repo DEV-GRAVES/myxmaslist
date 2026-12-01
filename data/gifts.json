@@ -254,7 +254,8 @@
     "alternatives": [],
     "priority": false,
     "addedAt": "2026-12-01",
-    "lastChecked": "2026-12-01"
+    "lastChecked": "2026-12-01",
+    "lowPriority": true
   },
   {
     "id": "express-gift-card",
