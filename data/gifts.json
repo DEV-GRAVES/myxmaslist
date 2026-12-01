@@ -290,5 +290,41 @@
     "alternatives": [],
     "priority": false,
     "addedAt": "2026-12-01"
+  },
+  {
+    "id": "samsung-45w-wall-white-ep-t4511",
+    "name": "Samsung 45W Super Fast Wall Charger — White",
+    "description": "White EP-T4511XWEGUS US wall adapter with included 5A USB-C to USB-C cable; USB PD PPS for compatible Samsung phones.",
+    "cost": 40,
+    "store": "Samsung",
+    "url": "https://www.samsung.com/us/mobile-accessories/45w-pd-power-adapter-with-5a-usb-c-cable-white-sku-ep-t4511xwegus/",
+    "image": "",
+    "availability": "White cable bundle confirmed; stock and checkout price unverified.",
+    "notes": "Estimated $40; buy the bundle with the 5A cable, not adapter alone.",
+    "category": "Electronics",
+    "priority": false,
+    "delivery": "Confirm at checkout.",
+    "promoCodes": "No verified code.",
+    "alternatives": [],
+    "addedAt": "2026-12-01",
+    "lastChecked": "2026-12-01"
+  },
+  {
+    "id": "samsung-compatible-car-charger-white",
+    "name": "White Super Fast USB-C Car Charger — Samsung Preferred",
+    "description": "White 12V cigarette-lighter charger, ideally 45W USB-C PD PPS with white 5A USB-C to USB-C cable. Samsung brand preferred.",
+    "cost": 25,
+    "store": "Samsung / compatible retailer",
+    "url": "https://www.newegg.com/p/0S8-0001-01873?item=9SIA5E68H63347",
+    "image": "",
+    "availability": "White Samsung EP-L5300 45W variant not verified.",
+    "notes": "Linked white Samsung charger is an older Fast Charge model, not verified for 45W PPS. Use as reference only; seek white 45W PPS compatible alternative before buying. Budget estimate $25, cable included or purchased separately.",
+    "category": "Electronics",
+    "priority": false,
+    "delivery": "Confirm at checkout.",
+    "promoCodes": "No verified code.",
+    "alternatives": [],
+    "addedAt": "2026-12-01",
+    "lastChecked": "2026-12-01"
   }
 ]
