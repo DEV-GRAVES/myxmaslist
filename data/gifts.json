@@ -326,5 +326,31 @@
     "alternatives": [],
     "addedAt": "2026-12-01",
     "lastChecked": "2026-12-01"
+  },
+  {
+    "id": "cole-haan-grandpro-topspin-british-tan-11",
+    "name": "Cole Haan GrandPrø Topspin Leather Sneakers",
+    "description": "British Tan / cognac leather with light-colored sole, men's US size 11, regular width. Dress-casual court sneaker.",
+    "cost": 159.95,
+    "store": "Comfy Shoes",
+    "url": "https://www.zappos.com/p/mens-cole-haan-grandpro-topspin-sneaker-british-tan/product/9481388/color/983",
+    "image": "",
+    "category": "Footwear",
+    "availability": "Size 11 stock not verified.",
+    "delivery": "Confirm shipping at checkout.",
+    "promoCodes": "No verified promo code.",
+    "notes": "Target a sale around $70–110; current British Tan listing at Comfy Shoes is $159.95, size-specific inventory unverified. Do not substitute navy or white uppers.",
+    "alternatives": [
+      {
+        "store": "Comfy Shoes",
+        "url": "https://trendyandcomfy.com/products/cole-haan-mens-grandpro-topspin-sneakers-british-tan?variant=49226246520929",
+        "cost": 159.95,
+        "notes": "Confirm size 11 and return policy."
+      }
+    ],
+    "priority": false,
+    "lowPriority": true,
+    "addedAt": "2026-12-01",
+    "lastChecked": "2026-12-01"
   }
 ]
