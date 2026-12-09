@@ -1,5 +1,30 @@
 [
   {
+    "id": "philips-oneblade-360-qp430-80",
+    "name": "Philips Norelco OneBlade 360 Replacement Blades — 3 Pack",
+    "description": "Genuine 360 pivoting replacement face blades, QP430/80. Multipack preferred; same blade type as the pictured QP420/80 two-pack.",
+    "cost": 29.96,
+    "store": "Walmart",
+    "url": "https://www.walmart.com/ip/3088804450",
+    "image": "",
+    "category": "Personal Care",
+    "availability": "Local inventory not verified.",
+    "delivery": "Confirm pickup or delivery at checkout.",
+    "promoCodes": "Rollback price listed; confirm at checkout.",
+    "notes": "TOP PRIORITY. Buy genuine 360 blades, preferably three or more. Photo showed two-pack at $28.99. Three-pack listed at $29.96. Image pending.",
+    "alternatives": [
+      {
+        "store": "Target",
+        "url": "https://www.target.com/p/-/A-87205297",
+        "cost": null,
+        "notes": "Matching two-pack QP420/80; check current price."
+      }
+    ],
+    "addedAt": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "priority": true
+  },
+  {
     "id": "nike-burrow-fj6039-002",
     "name": "Nike Burrow Men's Slippers",
     "description": "Light Smoke Grey / Light Smoke Grey (FJ6039-002). Warm fleece-like lining, cushioned foam sole, grippy tread and zippered pocket. Men's US size 11.",
